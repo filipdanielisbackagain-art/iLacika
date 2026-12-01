@@ -1,0 +1,45 @@
+# Host/editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.iml
+
+# Build output and large generated artifacts
+out/
+build/
+dist/
+*.img
+*.iso
+*.ipsw
+*.dmg
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.xz
+*.bin
+*.elf
+*.dtb
+*.dtbo
+*.ko
+*.o
+*.a
+*.so
+
+# Local device dumps and sensitive logs
+private/
+local/
+device-dumps/
+serial-logs/
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
